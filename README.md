@@ -1,5 +1,3 @@
-# Campus to CEO
+# AYAN — Independent Creative
 
-Website for Campus to CEO — a skills training institute in Bhajanpura, Delhi offering Digital Marketing, Graphic Design and Web Development courses.
-
-Contact: +91 98910 66751
+Personal portfolio site for AYAN, an independent creative exploring filmmaking, design, technology and digital experiences.
